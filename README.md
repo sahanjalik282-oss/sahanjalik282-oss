@@ -1,6 +1,5 @@
 <!-- ==================== 1. HEADER & PIXEL-ART BANNER ==================== -->
 <img src="https://ibb.co/jvZ2PkyL" width="100%" />
-[![MasterHead](https://user-images.githubusercontent.com/10498744/210012254-234538ff-d198-48aa-8964-37e6fd45d227.gif)]()
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:00F260,100:0575E6&height=200&section=header&text=Hey%20there!%20I'm%20Anjali%20kumari&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=45&desc=C%20%7C%20C++%20%7C%20Python%20%7C%20Java%20%7C%20Problem%20Solver&descAlignY=68&descSize=18" alt="Venom Banner" />
 </div>
