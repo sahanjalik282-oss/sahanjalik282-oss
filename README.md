@@ -26,14 +26,14 @@
   <a href="mailto:sahanjalik282@gmail.com">
     <img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://github.com/ahanjalik282-oss" target="_blank">
+  <a href="https://github.com/sahanjalik282-oss" target="_blank">
     <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
 
 <!-- Live Profile Views Counter -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ahanjalik282-oss&label=PROFILE+VIEWS&style=for-the-badge&color=0e75b6" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=sahanjalik282-oss&label=PROFILE+VIEWS&style=for-the-badge&color=0e75b6" alt="Profile Views" />
 </p>
 
 <hr />
@@ -70,7 +70,7 @@ I enjoy:
 ### 🌐 Dev & Tools
 <p align="left">
   <img src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <a href="https://github.com/ahanjalik282-oss" target="_blank">
+  <a href="https://github.com/sahanjalik282-oss" target="_blank">
     <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <img src="https://img.shields.io/badge/VS%20CODE-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
@@ -93,7 +93,7 @@ I enjoy:
 ## GitHub Activity
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=ahanjalik282-oss&theme=radical&&border_radius=6&v=1" alt="GitHub Streak and Total Contributions" />
+  <img src="https://streak-stats.demolab.com?user=sahanjalik282-oss&theme=radical&&border_radius=6&v=1" alt="GitHub Streak and Total Contributions" />
 </div>
 
 <hr />
